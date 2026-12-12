@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.3.7](https://github.com/www-zaq-ai/lingua_ex/compare/v0.3.6...v0.3.7) (2026-12-12)
+
+
+### Bug Fixes
+
+* distribute the verified Lingua binaries from ZAQ ([249b552](https://github.com/www-zaq-ai/lingua_ex/commit/249b552e8760276cf48d808b3a3cc644cfb453b3))
+* distribute the ZAQ wrapper as version 0.3.7 ([f93bb80](https://github.com/www-zaq-ai/lingua_ex/commit/f93bb809961ae61f367fc1fa45a6051431f3e596))
+* upgrade Rust Lingua to 1.8.0 and preserve supported NIF builds ([7a35837](https://github.com/www-zaq-ai/lingua_ex/commit/7a358377ebe4069b5480e7f6d160dfc0c9e12a6c))
+* use organization Lingua release URLs (work-s5v) ([4ec915d](https://github.com/www-zaq-ai/lingua_ex/commit/4ec915d5368aea4caef1891c776f2f1c033973a0))
+
 ## [0.3.6](https://github.com/joshrotenberg/lingua_ex/compare/v0.3.5...v0.3.6) (2026-01-17)
 
 
